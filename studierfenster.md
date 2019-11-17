@@ -4,4 +4,4 @@
 
 * Click _Implant Generation_ button and enter the interface.
 ![example](https://github.com/jianning-li/Skull-Data-Processing/blob/master/images/interface.PNG)
-click _Choose File_ button and select the defected skull to be reconstructed. and then click _Upload & Construct_ .
+click _Choose File_ button and select the defected skull to be reconstructed. and then click _Upload & Construct_.
