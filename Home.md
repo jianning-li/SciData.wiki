@@ -1,1 +1,2 @@
-![asdf](C:\Users\Jianning\Desktop\CAMedProject\SciData\Capture1.PNG)Welcome to the Skull-Data-Processing wiki!
+Welcome to the Skull-Data-Processing wiki!
+![asdfasdf](https://github.com/jianning-li/Skull-Data-Processing/master/images/Capture1.PNG)
