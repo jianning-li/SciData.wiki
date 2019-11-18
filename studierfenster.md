@@ -9,3 +9,5 @@ click **_Choose File_** button (1) and select the defected skull (_filename.nrrd
 ![example](https://github.com/jianning-li/Skull-Data-Processing/blob/master/images/visualization.png)
 
 * Click **_Choose File_** button (5) on the second window and select the same file as in the first window. Then click **_Upload & Construct_** (6), this operation will call the deep learning algorithm run in the server and return the reconstructed skull. The 3D model of the reconstructed skull will be shown in the second window (7). The mesh file can also be downloaded by clicking **_Download .obj_** (8).
+
+* Before moving on to the third window, make sure that the first two reconstructions have been complete. Click **_Start Generation_** button
