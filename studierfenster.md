@@ -4,5 +4,9 @@
 
 * Click _Implant Generation_ button and enter the interface.
 ![example](https://github.com/jianning-li/Skull-Data-Processing/blob/master/images/interface.PNG)
+
 click _Choose File_ button and select the defected skull (_filename.nrrd_) to be reconstructed and then click _Upload & Construct_. 
-The 3D model of the defected skull will be created from _filename.nrrd_ and shown in the first window. For better visualization
+The 3D model (mesh) of the defected skull will be created from _filename.nrrd_ and shown in the first window. The mesh file of the defected skull can be downloaded by clicking _Download .obj_. 
+
+
+For better visualization, 
