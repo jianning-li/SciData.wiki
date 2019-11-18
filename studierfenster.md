@@ -1,4 +1,4 @@
-# Automatic skull reconstruction and cranial implant generation (a simple usage guide)
+# Automatic skull reconstruction and cranial implant generation (a simple user guide)
 * Go to [**Studierfenster**](http://studierfenster.tugraz.at/) and locate **_3D Skull Reconstruction_**--**_Implant Generation_**.
 ![example](https://github.com/jianning-li/SciData/blob/master/images/main_page.PNG)
 
