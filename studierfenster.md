@@ -1,5 +1,5 @@
 # Automatic skull reconstruction and cranial implant generation (a tutorial)
-* Go to [**Studierfenster**](http://studierfenster.tugraz.at/) and locate 3D Skull Reconstruction--Implant Generation.
+* Go to [**Studierfenster**](http://studierfenster.tugraz.at/) and locate **_3D Skull Reconstruction_**--**_Implant Generation_**.
 ![example](https://github.com/jianning-li/SciData/blob/master/images/main_page.PNG)
 
 * Click **_Implant Generation_** button and enter the interface.
